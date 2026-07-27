@@ -9,7 +9,7 @@ A polished, responsive redesign created for the **Dettroin Full Stack Developer 
 - **Email:** _Add your email address_
 - **GitHub Username:** _Add your GitHub username_
 - **Selected Website:** [Vasant Valley School](https://www.vasantvalley.org/)
-- **Live Demo:** _Add your Vercel or published URL_
+- **Live Demo:** [https://vasant-valley-reimagined.mansibirhman417.chatgpt.site](https://vasant-valley-reimagined.mansibirhman417.chatgpt.site)
 
 ## Overview
 
