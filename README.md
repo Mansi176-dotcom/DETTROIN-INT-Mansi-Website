@@ -4,10 +4,11 @@ A polished, responsive redesign created for the **Dettroin Full Stack Developer 
 
 ## Candidate Details
 
-- **Full Name:** _Add your full name_
+- **Full Name:** Mansi Birhman
 - **Intern ID:** _Add your intern ID_
-- **Email:** _Add your email address_
-- **GitHub Username:** _Add your GitHub username_
+- **Email:** mansi.birhman.ug24@nsut.ac.in
+- **GitHub Username:** [Mansi176-dotcom](https://github.com/Mansi176-dotcom)
+- **Repository:** [DETTROIN-INT-Mansi-Website](https://github.com/Mansi176-dotcom/DETTROIN-INT-Mansi-Website)
 - **Selected Website:** [Vasant Valley School](https://www.vasantvalley.org/)
 - **Live Demo:** [https://vasant-valley-reimagined.mansibirhman417.chatgpt.site](https://vasant-valley-reimagined.mansibirhman417.chatgpt.site)
 
