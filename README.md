@@ -10,7 +10,7 @@ A polished, responsive redesign created for the **Dettroin Full Stack Developer 
 - **GitHub Username:** [Mansi176-dotcom](https://github.com/Mansi176-dotcom)
 - **Repository:** [DETTROIN-INT-Mansi-Website](https://github.com/Mansi176-dotcom/DETTROIN-INT-Mansi-Website)
 - **Selected Website:** [Vasant Valley School](https://www.vasantvalley.org/)
-- **Live Demo:** [https://vasant-valley-reimagined.mansibirhman417.chatgpt.site](https://vasant-valley-reimagined.mansibirhman417.chatgpt.site)
+- **Live Demo:** [https://dettroin-int-mansi-website.vercel.app](https://dettroin-int-mansi-website.vercel.app)
 
 ## Overview
 
